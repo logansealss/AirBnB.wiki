@@ -1,1 +1,1 @@
-# Database Schema
+![](https://github.com/logansealss/AirBnB/blob/main/backend/airbnb_dbdiagram.png?raw=true)
