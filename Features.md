@@ -8,10 +8,11 @@
 - Users can log out of their account and be redirected to the landing page.
 
 ## Spots
-- The landing page is a page that displays spots to the user. All users are able to view all spots.
+- The landing page displays spots to the user. All users are able to view all spots.
 - There is a button that allows users to create a spot. Only logged in users are able to create a spot.
-- On a spot's page, only the owner of the spot is able to update or delete the spot.
+- The owner of a spot is able to update and delete a spot.
 
 ## Reviews
 - The reviews for a particular spot will load on the spot's page.
-- Only logged in users that do not own the spot are able to add a review to a spot and delete their review.
+- Only logged in users that do not own the spot are able to add a review to a spot.
+- A user is able to view and delete their reviews.
